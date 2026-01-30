@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Upkeepo – Reduce Downtime Instantly</title>
+  <link rel="stylesheet" href="css.css" />
+</head>
+<body>
+
+  <!-- Icon sprite (outline style, consistent) -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="sr-only">
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24">
+      <path d="M6.5 3h3l1 5-2 2c1.2 2.4 3.1 4.3 5.5 5.5l2-2 5 1v3c0 1.1-.9 2-2 2C10.6 22 2 13.4 2 3c0-1.1.9-2 2-2h2.5Z"/>
+    </symbol>
+    <symbol id="i-tap" viewBox="0 0 24 24">
+      <path d="M11 4a2 2 0 0 1 2 2v8h1V9a2 2 0 1 1 4 0v6.5a4.5 4.5 0 0 1-4.5 4.5H11a4 4 0 0 1-4-4v-5a2 2 0 1 1 4 0v2h1V6a2 2 0 0 1 2-2Z"/>
+    </symbol>
+    <symbol id="i-send" viewBox="0 0 24 24">
+      <path d="M4 12l17-8-7 17-2.5-7.5L4 12Z"/>
+      <path d="M21 4 11.5 13.5"/>
+    </symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24">
+      <path d="M18 8a6 6 0 1 0-12 0c0 7-3 7-3 7h18s-3 0-3-7Z"/>
+      <path d="M10 19a2 2 0 0 0 4 0"/>
+    </symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  </svg>
+
+  <!-- NAV -->
+  <header class="topbar">
+    <div class="container nav">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name">Upkeepo</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#how">How it helps</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#about">About</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a class="btn btn-ghost" href="tel:YOUR_PHONE_NUMBER">
+          <svg class="icon-sm" aria-hidden="true"><use href="#i-phone"></use></svg>
+          Call
+        </a>
+        <a class="btn btn-primary" href="tel:YOUR_PHONE_NUMBER">Request Demo</a>
+
+        <button class="btn btn-ghost btn-icon mobile-only" id="menuBtn"
+          aria-expanded="false" aria-controls="mobileMenu" type="button">
+          <svg class="icon-sm" aria-hidden="true" id="menuIcon"><use href="#i-menu"></use></svg>
+          <span class="btn-label">Menu</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu" role="navigation" aria-label="Mobile">
+      <div class="container mobile-menu-inner">
+        <a class="m-link" href="#how">How it helps</a>
+        <a class="m-link" href="#pricing">Pricing</a>
+        <a class="m-link" href="#about">About</a>
+        <a class="m-link" href="tel:YOUR_PHONE_NUMBER">Call</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1>Know about problems instantly. Fix them faster.</h1>
+          <p>
+            Upkeepo helps self-service businesses reduce downtime and protect revenue.
+            Customers report issues the moment they happen, and owners get instant mobile alerts
+            so they can respond quickly—without constant manual checks.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="tel:YOUR_PHONE_NUMBER">
+              <svg class="icon-sm" aria-hidden="true"><use href="#i-phone"></use></svg>
+              Call for Demo
+            </a>
+            <a class="btn btn-ghost" href="#how">See how it helps</a>
+          </div>
+        </div>
+
+        <!-- Full screen-ish visual card -->
+        <div class="hero-media">
+          <img
+            class="hero-image"
+            src="A_split-screen_digital_photograph_showcases_two_sc.png"
+            alt="Customer report view and owner alert view"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT HELPS -->
+    <section id="how" class="section">
+      <div class="container">
+        <h2 class="section-title">How this helps your business</h2>
+        <p class="section-desc">
+          Instead of discovering problems hours later, you get visibility immediately.
+          This improves customer experience, reduces lost revenue, and keeps operations running smoothly.
+        </p>
+
+        <div class="cards-3">
+          <article class="card">
+            <div class="icon-box">
+              <svg class="icon-lg" aria-hidden="true"><use href="#i-tap"></use></svg>
+            </div>
+            <h3>Issues reported immediately</h3>
+            <p>
+              Customers can report problems in seconds right at the location,
+              so issues don’t go unnoticed.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="icon-box">
+              <svg class="icon-lg" aria-hidden="true"><use href="#i-send"></use></svg>
+            </div>
+            <h3>No missed problems</h3>
+            <p>
+              Reports reach you automatically. If there’s a temporary connection issue,
+              reports are saved and synced so nothing is lost.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="icon-box">
+              <svg class="icon-lg" aria-hidden="true"><use href="#i-bell"></use></svg>
+            </div>
+            <h3>Faster response</h3>
+            <p>
+              Mobile notifications and SMS alerts help you act quickly,
+              reduce downtime, and keep customers satisfied.
+            </p>
+          </article>
+        </div>
+
+        <div class="two-col">
+          <div class="panel">
+            <h3>What owners get</h3>
+            <ul class="checklist">
+              <li><span class="check"><svg class="icon-xs" aria-hidden="true"><use href="#i-check"></use></svg></span>Instant alerts when something breaks</li>
+              <li><span class="check"><svg class="icon-xs" aria-hidden="true"><use href="#i-check"></use></svg></span>Less downtime, more revenue</li>
+              <li><span class="check"><svg class="icon-xs" aria-hidden="true"><use href="#i-check"></use></svg></span>Fewer complaints, better experience</li>
+            </ul>
+          </div>
+
+          <div class="panel">
+            <h3>Multi-location ready</h3>
+            <ul class="checklist">
+              <li><span class="check"><svg class="icon-xs" aria-hidden="true"><use href="#i-check"></use></svg></span>Manage multiple locations in one place</li>
+              <li><span class="check"><svg class="icon-xs" aria-hidden="true"><use href="#i-check"></use></svg></span>Update issue status as resolved</li>
+              <li><span class="check"><svg class="icon-xs" aria-hidden="true"><use href="#i-check"></use></svg></span>Review history to prevent repeat problems</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section id="pricing" class="section section-soft">
+      <div class="container">
+        <h2 class="section-title">Pricing</h2>
+        <p class="section-desc">Simple plans. Start small, then scale.</p>
+
+        <div class="pricing-3">
+          <article class="price-card">
+            <h3>Starter</h3>
+            <div class="price">$49<span>/mo</span></div>
+            <ul class="bullets">
+              <li>1 location</li>
+              <li>Instant alerts</li>
+              <li>Issue history</li>
+            </ul>
+            <a class="btn btn-primary block" href="tel:YOUR_PHONE_NUMBER">Call to start</a>
+          </article>
+
+          <article class="price-card featured">
+            <div class="badge">Most popular</div>
+            <h3>Pro</h3>
+            <div class="price">$99<span>/mo</span></div>
+            <ul class="bullets">
+              <li>Up to 3 locations</li>
+              <li>SMS + app alerts</li>
+              <li>Insights</li>
+            </ul>
+            <a class="btn btn-primary block" href="tel:YOUR_PHONE_NUMBER">Request demo</a>
+          </article>
+
+          <article class="price-card">
+            <h3>Business</h3>
+            <div class="price">$199<span>/mo</span></div>
+            <ul class="bullets">
+              <li>Multiple locations</li>
+              <li>Team routing</li>
+              <li>Priority support</li>
+            </ul>
+            <a class="btn btn-primary block" href="tel:YOUR_PHONE_NUMBER">Call for pricing</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="container about-grid">
+        <div>
+          <h2 class="section-title left">About Upkeepo</h2>
+          <p class="section-desc left">
+            Upkeepo was built for owners who want visibility, speed, and control—without adding staff or
+            doing constant manual checks. When customers can report issues instantly, you fix faster and lose less revenue.
+          </p>
+
+          <a class="btn btn-primary" href="tel:YOUR_PHONE_NUMBER">
+            <svg class="icon-sm" aria-hidden="true"><use href="#i-phone"></use></svg>
+            Talk to us
+          </a>
+        </div>
+
+        <img
+          class="about-image"
+          src="https://images.unsplash.com/photo-1611224923853-80b023f02d71?auto=format&fit=crop&w=1400&q=80"
+          alt="Tablet system"
+        />
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="final-cta">
+      <div class="container final-cta-inner">
+        <div>
+          <h2>Ready to reduce downtime?</h2>
+          <p>Call now to see how Upkeepo works for your locations.</p>
+        </div>
+        <a class="btn btn-primary" href="tel:YOUR_PHONE_NUMBER">
+          <svg class="icon-sm" aria-hidden="true"><use href="#i-phone"></use></svg>
+          Call for Demo
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>© <span id="year"></span> Upkeepo</div>
+      <div class="footer-links">
+        <a href="#how">How it helps</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#about">About</a>
+        <a href="tel:YOUR_PHONE_NUMBER">Call</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Mobile menu
+    const btn = document.getElementById('menuBtn');
+    const menu = document.getElementById('mobileMenu');
+    const icon = document.getElementById('menuIcon');
+
+    function setOpen(open){
+      menu.classList.toggle('open', open);
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      icon.innerHTML = open ? '<use href="#i-x"></use>' : '<use href="#i-menu"></use>';
+    }
+
+    btn.addEventListener('click', () => setOpen(!menu.classList.contains('open')));
+
+    document.querySelectorAll('.m-link').forEach(link => {
+      link.addEventListener('click', () => setOpen(false));
+    });
+
+    window.addEventListener('resize', () => {
+      if (window.innerWidth > 900) setOpen(false);
+    });
+  </script>
+
+</body>
+</html>
